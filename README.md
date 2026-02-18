@@ -11,7 +11,7 @@ This repository was developed as a practical monitoring workflow (presence/absen
 
 ## What this does
 
-### Step 1 — Bulk screening
+### Step 1 — Bulk classification
 - Recursively scans a directory of AudioMoth WAV files (expected filename format: `YYYYMMDD_HHMMSS.WAV`)
 - Runs BirdNET inference for a target species label
 - Filters detections using `min_conf_keep`
@@ -21,7 +21,7 @@ This repository was developed as a practical monitoring workflow (presence/absen
 - Adds “Sound file” column to Raven selection tables (if missing)
 - Extracts fixed-length clips around labelled selections (positive + negative) using `tuneR`
 - Runs BirdNET on clips and selects a confidence threshold using validation data
-- Reports performance on a held-out test set (TP/FP/TN/FN, precision, recall, F1, specificity, balanced accuracy, MCC)
+- Reports performance on a held-out test set (TP/FP/TN/FN, precision, recall, F1)
 
 
 ## Requirements
