@@ -1,4 +1,4 @@
-# AudioMoth WAV BirdNET Screening Pipeline (R)
+# AudioMoth WAV BirdNET Classification Pipeline (R)
 
 Open-source R workflow for screening large AudioMoth WAV datasets for a focal species using BirdNET, generating:
 1) raw per-segment predictions
