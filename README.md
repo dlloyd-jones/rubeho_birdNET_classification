@@ -1,7 +1,7 @@
 # AudioMoth WAV BirdNET Classification Pipeline (R)
 
 Open-source R workflow for screening large AudioMoth WAV datasets for a focal species using BirdNET, generating:
-1) raw per-segment predictions
+1) raw per-segment predictions for Spot-throat bird calls
 2) merged detection “events” (clustered by time gap)
 3) per-file summary counts
 4) produce hourly activity plot 
@@ -21,7 +21,7 @@ This repository was developed as a practical monitoring workflow (presence/absen
 - Adds “Sound file” column to Raven selection tables (if missing)
 - Extracts fixed-length clips around labelled selections (positive + negative) using `tuneR`
 - Runs BirdNET on clips and selects a confidence threshold using validation data
-- Reports performance on a held-out test set (TP/FP/TN/FN, precision, recall, F1)
+- Reports performance on a test set of recordings (TP/FP/TN/FN, precision, recall, F1)
 
 
 ## Requirements
