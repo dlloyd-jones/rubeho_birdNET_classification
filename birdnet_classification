@@ -8,9 +8,9 @@
 # ============================================================
 
 # ----------------- SETTINGS -----------------
-am_root       <- "/Users/[INSERT]"                 # AudioMoth WAV root (recursive)
-out_dir       <- "/Users/[INSERT]"                    # outputs folder
-cctz_root     <- "/Users/[INSERT]"                       # gold standard root
+am_root       <- "/Users/[INSERT]"                 # AudioMoth WAV root (recursive) – insert your pathname
+out_dir       <- "/Users/[INSERT]"                    # outputs folder – insert your pathname
+cctz_root     <- "/Users/[INSERT]"                       # gold standard root – insert your pathname
 species_label <- "Modulatrix stictigula_Spot-throat"           # BirdNET label
 
 min_conf_keep <- 0.10   # keep detections >= this confidence (screening threshold; tune later)
@@ -192,7 +192,7 @@ if (nrow(events_hr) == 0) {
 # ============================================================
 # STEP 2 — Gold-standard prep + clip extraction + calibration
 # Uses folder structure:
-#   .../train/Modulatrix_stictigula   (Raven tables + positive clips)
+#   .../train/Modulatrix_stictigula   (Raven tables + positive clips) – you'll need to set up the training, gold-standard data with the same folder structure here
 #   .../train/negative               (negative clips)
 #   .../val/* and .../test/*         (auto-split by recording id)
 # ============================================================
